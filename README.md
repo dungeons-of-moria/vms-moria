@@ -1,4 +1,4 @@
-# VMS Moria 4.8
+# VMS Moria 4.5
 
 _The Dungeons of Moria_ is a single player dungeon simulation originally
 written by Robert Alan Koeneke and first released in 1983 (although Koeneke
@@ -30,5 +30,5 @@ owners. After preparing for their adventure, the player can descend into the
 dungeons of MORIA, where fantastic adventures await their coming!
 
 
-_If you have any other version of VMS Moria than 4.43 and 4.8, then please get
+_If you have any other version of VMS Moria than 4.43, 4.50 and 4.8, then please get
 in touch so we can add that code to this repository._

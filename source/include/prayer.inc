@@ -90,7 +90,7 @@
 			            begin
 			              exp := exp + sexp;
 			              prt_experience;
-				      sexp := 0;
+			              sexp := 0;
 			            end
 			      end;
 			    with py.misc do
