@@ -73,7 +73,7 @@
 	{ NOTE: Remove or comment out for VMS 4.0 or greater		}
 [psect(setup$code)] procedure setup_io_pause;
     begin
-      convert_time(IO$MOR_IOPAUSE,IO$BIN_PAUSE);
+(*      convert_time(IO$MOR_IOPAUSE,IO$BIN_PAUSE);	*)
     end;
 
 
@@ -520,7 +520,7 @@
 		  end;
 	path		= packed array [1..128] of char;
     var
-	i1		: integer;
+	i1,i2		: integer;
 	tmp_str		: path;
 	image_path	: vtype;
 	flag		: boolean;
@@ -575,7 +575,7 @@
 	if (tmp_str[i1] = ']') then flag := true;
 	image_path := image_path + tmp_str[i1];
 	if (i1 > 127) then flag := true;
-      until(flag);
+      until (flag);
       MORIA_HOU := image_path + 'HOURS.DAT';
       MORIA_MOR := image_path + 'MORIA.DAT';
       MORIA_MAS := image_path + 'MORIACHR.DAT';

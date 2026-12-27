@@ -1,6 +1,5 @@
 [psect(create$code)] procedure create_character;
 
-
 	{ Generates character's stats				-JWT-	}
   function get_stat : integer;
     var
@@ -343,7 +342,6 @@
       until(exit_flag);
     end;
 
-
   procedure get_money;
     var
 	tmp			: integer;
@@ -364,8 +362,8 @@
 	{							-JWT-	}
 
   begin
-    with py do
-      begin
+  repeat 
+  begin
 	{ This delay may be reduced, but is recomended to keep players	}
 	{ from continuously rolling up characters, which can be VERY	}
 	{ expensive CPU wise.						}
@@ -378,18 +376,15 @@
 	print_history;
 	put_misc1;
 	put_stats;
-	while (not(get_class)) do
-	  begin
-	    put_character;
-	    print_history;
-	    put_misc1;
-	    put_stats;
-	  end;
+  end until (get_class);
+	put_character;
+	print_history;
+	put_misc1;
+	put_stats;
 	get_money;
 	put_stats;
 	put_misc2;
 	put_misc3;
 	get_name;
 	pause_exit(24,player_exit_pause);
-      end
   end;
